@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Artisan Crafts &amp; Designs | Custom Furniture &amp; Crafts</title>
+<style>
+:root{--ink:#291c14;--muted:#69574a;--gold:#b88a51;--light:#f6f0e6;--dark:#24150e;--line:#d9c9b3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--light);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}a{color:inherit}button,input,textarea,select{font:inherit}button,a{touch-action:manipulation}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #b88a51;outline-offset:4px}
+header{background:var(--dark);color:#f8ebd7;border-bottom:1px solid #705135}.nav{max-width:1440px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:13px 5%}.brand{display:flex;align-items:center;gap:13px;text-decoration:none;font-family:Georgia,serif;font-size:19px;line-height:1.15}.brand img{width:54px;height:54px;object-fit:cover;border-radius:50%;border:1px solid #b88a51}.links{display:flex;align-items:center;gap:30px}.links a{text-decoration:none;font-size:14px}.links a:hover{text-decoration:underline}.gold-button{display:inline-block;background:#d2a66d;color:#24150e;border:1px solid #d2a66d;border-radius:4px;padding:11px 20px;font-weight:700;text-decoration:none;cursor:pointer}.gold-button:hover{background:#e4bb84}
+.hero{background:#3d2415;line-height:0}.hero img{display:block;width:100%;height:auto;max-height:650px;object-fit:contain;margin:auto}
+.intro{max-width:1320px;margin:auto;padding:62px 6% 58px;display:grid;grid-template-columns:1.15fr 1fr;gap:60px;align-items:center}.eyebrow{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#85613b;margin:0 0 12px}.intro h1,.section-title,.commission h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.08;letter-spacing:-.035em;margin:0}.intro h1{font-size:clamp(42px,5.4vw,78px)}.intro p:not(.eyebrow){font-size:18px;color:var(--muted);margin:0 0 15px}.text-link{font-size:14px;font-weight:700;text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:3px}.text-link:hover{color:#80572c}
+.work{border-top:1px solid var(--line);padding:48px 6% 64px;background:#eee4d5}.inner{max-width:1160px;margin:auto}.section-title{font-size:clamp(34px,4vw,54px)}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:28px}.card{background:#f9f4eb;border:1px solid var(--line);border-radius:6px;padding:30px;display:flex;align-items:flex-start;gap:22px}.icon{flex:none;width:64px;height:64px;border:1px solid #c8ad89;border-radius:50%;display:grid;place-items:center;color:#805a34}.icon svg{width:36px;height:36px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.card h3{font:normal 27px/1.2 Georgia,serif;margin:0 0 8px}.card p{color:var(--muted);margin:0}
+.process{padding:60px 6% 68px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:28px}.step{border-top:1px solid var(--gold);padding-top:17px}.step span{font:italic 20px Georgia,serif;color:#8b633a}.step h3{font:normal 24px Georgia,serif;margin:9px 0}.step p{margin:0;color:var(--muted)}
+.commission{background:var(--dark);color:#f5e8d5;padding:48px 6%}.commission .inner{display:flex;align-items:center;justify-content:space-between;gap:25px}.commission h2{font-size:clamp(32px,4vw,50px)}.commission p{color:#d7c3aa;margin:9px 0 0}
+footer{background:#1a100b;color:#d5bea2;padding:20px 6%;font-size:13px}.foot{max-width:1160px;margin:auto;display:flex;justify-content:space-between;gap:15px}
+dialog{width:min(520px,calc(100% - 28px));border:1px solid var(--line);border-radius:8px;background:var(--light);color:var(--ink);padding:26px}dialog::backdrop{background:#190f09aa}.dialog-head{display:flex;align-items:center;justify-content:space-between;gap:15px}.dialog-head h2{font:normal 30px Georgia,serif;margin:0}.close{border:0;background:transparent;font-size:26px;cursor:pointer;color:var(--ink)}label{display:block;font-size:14px;font-weight:700;margin-top:13px}input,textarea,select{display:block;width:100%;margin-top:4px;padding:9px 10px;border:1px solid #bca991;border-radius:4px;background:#fffaf3;color:var(--ink)}textarea{min-height:90px;resize:vertical}.form-note,#status{font-size:13px;color:var(--muted)}form .gold-button{margin-top:14px}#brief{width:100%;min-height:100px}
+@media(max-width:720px){.nav{flex-wrap:wrap;gap:12px;padding:10px 5%}.brand{font-size:16px}.brand img{width:44px;height:44px}.links{width:100%;gap:16px;justify-content:space-between}.links .gold-button{padding:7px 10px}.intro{grid-template-columns:1fr;gap:18px;padding:35px 6%}.intro p:not(.eyebrow){font-size:16px}.cards,.steps{grid-template-columns:1fr}.card{padding:20px;gap:14px}.icon{width:48px;height:48px}.icon svg{width:28px;height:28px}.commission .inner,.foot{align-items:flex-start;flex-direction:column}.work,.process{padding-top:35px;padding-bottom:38px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.hero img{width:100%;height:auto;max-height:none;aspect-ratio:3.4;object-fit:cover;object-position:center}
+.products{background:#eee4d5;border-top:1px solid var(--line);padding:48px 6% 64px}
+.product-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:26px}
+.product{overflow:hidden;border:1px solid var(--line);border-radius:7px;background:#f9f4eb}
+.product-image{aspect-ratio:1.55;overflow:hidden;background:#a8a395}
+.product-image img{display:block;width:100%;height:100%;object-fit:cover}
+.flag-image img{object-position:50% 38%}.cross-image img{object-fit:contain}
+.product-info{padding:22px 24px 25px}.product-heading{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.product h3{font:normal clamp(23px,2.4vw,32px)/1.2 Georgia,serif;margin:0}
+.price{font:normal 25px Georgia,serif;color:#80572c;white-space:nowrap}.product p{color:var(--muted);margin:7px 0 17px}
+.links{flex-wrap:wrap}
+@media(max-width:720px){.hero img{aspect-ratio:2.67}.product-grid{grid-template-columns:1fr}.products{padding:35px 6% 38px}.links{justify-content:flex-start;gap:12px}.product-info{padding:18px}}
+/* Transparent brand header */
+.brand-banner{display:flex;align-items:center;justify-content:center;gap:18px;background:transparent;padding:28px 20px 20px;color:#80572c;line-height:normal}
+.plane-mark{width:clamp(52px,7vw,92px);height:auto;flex:none}
+.wordmark{display:flex;flex-direction:column;color:var(--ink)}
+.wordmark-main{font:normal clamp(38px,6vw,78px)/.95 Georgia,serif;letter-spacing:.09em;text-transform:uppercase}
+.wordmark-sub{font:700 clamp(11px,1.6vw,20px)/1.5 Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;margin-top:6px}
+header{background:transparent;color:var(--ink);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.nav{justify-content:center;padding:10px 5%}.links{justify-content:center;flex-wrap:wrap;width:auto}
+.email-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:12px}
+.email-actions a,.copy-request{font-size:14px;font-weight:700;color:#72502f}
+.copy-request{border:0;background:none;text-decoration:underline;cursor:pointer;padding:0}
+#email-options textarea{min-height:120px}
+@media(max-width:720px){.brand-banner{padding:20px 12px 15px;gap:10px}.links{justify-content:center;gap:12px}.nav{padding:9px 4%}}
+.links .social-link{color:#80572c;font-weight:700}.links .social-link:hover{text-decoration:underline}
+/* Banner social links and walnut palette */
+.brand-banner{justify-content:space-between;gap:12px;max-width:1160px;margin:0 auto;padding:24px 5%}
+.brand-center{display:flex;align-items:center;justify-content:center;gap:18px}
+.banner-social{display:flex;flex-direction:column;align-items:center;gap:5px;text-decoration:none;color:#e5bd80;font-size:12px;font-weight:700;letter-spacing:.04em}
+.banner-social svg{width:44px;height:44px;padding:9px;border:1px solid #9f7847;border-radius:50%;background:#392318}
+.banner-social:hover svg,.banner-social:focus-visible svg{background:#604025;color:#fff0d4}
+body{background:#25170f;color:#f3e3cc}
+.brand-banner{color:#d3a469}.wordmark{color:#f5e4cb}
+header{background:#352116;color:#f3e3cc;border-color:#6f4f32}
+.intro{background:#25170f}.intro p:not(.eyebrow){color:#d1baa0}
+.eyebrow{color:#cda16b}.text-link{color:#e6bd83}
+.products{background:#e9dcc8;color:var(--ink);border-color:#806044}
+.products .eyebrow,.work .eyebrow,.process .eyebrow{color:#80572c}
+.work{background:#f6f0e6;color:var(--ink)}
+.process{background:#352116;color:#f3e3cc}
+.process .eyebrow,.step span{color:#d2a66d}
+.step p{color:#d1baa0}.step{border-color:#977044}
+.commission{background:#1a100b;border-top:1px solid #705135}
+footer{background:#100a07}
+dialog{color:var(--ink)}
+@media(max-width:720px){.brand-banner{gap:8px;padding:18px 3%}.brand-center{gap:6px}.brand-center .plane-mark{width:38px}.wordmark-main{font-size:clamp(25px,6vw,42px)}.wordmark-sub{font-size:8px;letter-spacing:.12em;margin-top:3px}.banner-social{font-size:10px;letter-spacing:0}.banner-social svg{width:34px;height:34px;padding:7px}}
+</style>
+</head>
+<body>
+<div class="hero brand-banner" aria-label="Artisan Crafts and Designs">
+<a class="banner-social" href="https://www.instagram.com/artisan_crafts_designs/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (opens in a new tab)">
+<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a>
+<div class="brand-center"><svg class="plane-mark" viewBox="0 0 100 65" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M8 51h82v7H8z M13 49c6-8 15-7 23-11l17-8 19 5 10 14z M34 38l17-23 5-5 4 3-17 23 M66 34l-5-15 9-8 9-2-8 10 7 23 M19 44l-2-8c-1-6 10-7 11-1l-1 7"/>
+</g></svg>
+<div class="wordmark"><span class="wordmark-main">Artisan</span><span class="wordmark-sub">Crafts &amp; Designs</span></div>
+</div>
+<a class="banner-social" href="https://www.facebook.com/profile.php?id=61583914562147" target="_blank" rel="noopener noreferrer" aria-label="Facebook (opens in a new tab)">
+<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M14 21v-8h3l.5-3.5H14V7.3c0-1 .3-1.7 1.8-1.7H18V2.4c-.6-.1-1.8-.2-3.1-.2-3.1 0-5.1 1.8-5.1 5.2v2.1H7V13h2.8v8z"/></svg><span>Facebook</span></a>
+</div>
+<header><nav class="nav" aria-label="Main navigation">
+
+<div class="links"><a href="#products">For sale</a><a href="#work">What I make</a><a href="#process">Process</a><button class="gold-button" type="button" data-open>Request a commission</button></div>
+</nav></header>
+<main>
+
+<section class="intro">
+<div><p class="eyebrow">Custom furniture &amp; crafts</p><h1>Made by hand.<br>Made for you.</h1></div>
+<div><p>Bring your ideas to life with custom furniture and handcrafted pieces designed around your space and style.</p><a class="text-link" href="#work">Explore what I make &rarr;</a></div>
+</section>
+<section class="products" id="products"><div class="inner">
+<p class="eyebrow">Available pieces</p><h2 class="section-title">For sale</h2>
+<div class="product-grid">
+<article class="product"><div class="product-image flag-image"><img src="assets/american-flag.jpeg" alt="Wooden American flag"></div>
+<div class="product-info"><div class="product-heading"><h3>American Flag</h3><span class="price">$75</span></div><p>19.5&quot; x 37&quot;</p><button type="button" class="gold-button" data-product="American Flag - 19.5&quot; x 37&quot; ($75)">Purchase</button></div></article>
+<article class="product"><div class="product-image cross-image"><img src="assets/american-flag-cross.jpeg" alt="Wooden cross with an American flag design"></div>
+<div class="product-info"><div class="product-heading"><h3>American Flag Cross</h3><span class="price">$25</span></div><p>American flag design</p><button type="button" class="gold-button" data-product="American Flag - 19.5&quot; x 37&quot; ($75)">Purchase</button></div></article>
+</div></div></section>
+<section class="work" id="work"><div class="inner"><p class="eyebrow">The workshop</p><h2 class="section-title">What I make</h2>
+<div class="cards">
+<article class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M5 16 20 10 35 16 20 23Z M5 16v4l15 7 15-7v-4 M10 23v11m20-11v11 M20 27v8"/></svg></div><div><h3>Custom furniture</h3><p>Furniture created around your dimensions, needs and personal style. Share your ideas for a one-of-a-kind piece.</p></div></article>
+<article class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="m8 28 17-18 5 5-17 18z M22 13l5 5 M8 28l-2 7 7-2 M29 24l4 4m-3-10 6 1 M22 6l1 5"/></svg></div><div><h3>Handcrafted goods</h3><p>Personal crafts and decorative pieces with character. Get in touch to discuss a design or gift idea.</p></div></article>
+</div></div></section>
+<section class="process" id="process"><div class="inner"><p class="eyebrow">From idea to finished piece</p><h2 class="section-title">Commission process</h2>
+<div class="steps"><article class="step"><span>01</span><h3>Share your idea</h3><p>Describe the piece, its purpose and any dimensions or inspiration you have.</p></article><article class="step"><span>02</span><h3>Discuss the design</h3><p>Work through the details, materials, budget and timing together.</p></article><article class="step"><span>03</span><h3>Bring it to life</h3><p>Once the design is agreed, the piece can move into the making stage.</p></article></div>
+</div></section>
+<section class="commission"><div class="inner"><div><h2>Have a project in mind?</h2><p>Start a custom commission request.</p></div><button class="gold-button" type="button" data-open>Request a commission</button></div></section>
+</main>
+<footer><div class="foot"><span>Artisan Crafts &amp; Designs</span><a href="#">Back to top &uarr;</a></div></footer>
+<dialog id="request"><div class="dialog-head"><h2 id="request-title">Project inquiry</h2><button class="close" type="button" aria-label="Close">&times;</button></div>
+<form id="inquiry">
+<label>Your name<input name="name" required autocomplete="name"></label>
+<label>Email address<input name="email" type="email" required autocomplete="email"></label>
+<label>Project type<select name="type"><option>Custom furniture</option><option>Handcrafted goods</option><option>Other</option><option>Product purchase</option></select></label>
+<label>Tell me about your project<textarea name="details" required placeholder="Include dimensions, style, budget or timing if known."></textarea></label>
+<p class="form-note">Continue to Gmail to send your request to artisancraftdesigns25@gmail.com.</p>
+<button class="gold-button" type="submit">Continue to Gmail</button>
+</form>
+<div id="email-options" hidden>
+<p id="status" role="status"></p>
+<div class="email-actions"><a id="gmail-link" class="gold-button" target="_blank" rel="noopener">Open Gmail</a><a id="mail-link">Open email app</a><button class="copy-request" type="button" id="copy-request">Copy request</button></div>
+<label>Request text<textarea id="request-text" readonly></textarea></label>
+<button class="copy-request" id="edit-request" type="button">Edit request</button>
+</div>
+</dialog>
+<script>
+const dialog=document.getElementById('request');
+const form=document.getElementById('inquiry');
+const options=document.getElementById('email-options');
+function openRequest(product){
+  form.reset();form.hidden=false;options.hidden=true;
+  document.getElementById('request-title').textContent=product?'Purchase request':'Project inquiry';
+  if(product){form.elements.type.value='Product purchase';form.elements.details.value='I would like to purchase '+product+'.';}
+  dialog.showModal();
+}
+document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>openRequest('')));
+document.querySelectorAll('[data-product]').forEach(b=>b.addEventListener('click',()=>openRequest(b.dataset.product)));
+document.querySelector('.close').addEventListener('click',()=>dialog.close());
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  const f=new FormData(form);
+  const subject=f.get('type')==='Product purchase'?'Product purchase request':'Commission request';
+  const body='Name: '+f.get('name')+'\nEmail: '+f.get('email')+'\nType: '+f.get('type')+'\nDetails: '+f.get('details');
+  const address='artisancraftdesigns25@gmail.com';
+  const gmail='https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent(address)+'&su='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  document.getElementById('gmail-link').href=gmail;
+  document.getElementById('mail-link').href='mailto:'+address+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  document.getElementById('request-text').value='To: '+address+'\nSubject: '+subject+'\n\n'+body;
+  document.getElementById('status').textContent='Gmail should open in a new tab. If it does not, use one of the options below. Send the email to finish.';
+  form.hidden=true;options.hidden=false;
+  window.open(gmail,'_blank','noopener');
+});
+document.getElementById('edit-request').addEventListener('click',()=>{options.hidden=true;form.hidden=false;});
+document.getElementById('copy-request').addEventListener('click',async()=>{
+  const t=document.getElementById('request-text');
+  try{await navigator.clipboard.writeText(t.value);document.getElementById('status').textContent='Request copied.';}
+  catch(e){t.focus();t.select();document.getElementById('status').textContent='Copy the selected request text.';}
+});
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
