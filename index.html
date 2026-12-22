@@ -94,7 +94,7 @@ dialog{color:var(--ink)}
 <article class="product"><div class="product-image flag-image"><img src="assets/american-flag.jpeg" alt="Wooden American flag"></div>
 <div class="product-info"><div class="product-heading"><h3>American Flag</h3><span class="price">$75</span></div><p>19.5&quot; x 37&quot;</p><button type="button" class="gold-button" data-product="American Flag - 19.5&quot; x 37&quot; ($75)">Purchase</button></div></article>
 <article class="product"><div class="product-image cross-image"><img src="assets/american-flag-cross.jpeg" alt="Wooden cross with an American flag design"></div>
-<div class="product-info"><div class="product-heading"><h3>American Flag Cross</h3><span class="price">$25</span></div><p>American flag design</p><button type="button" class="gold-button" data-product="American Flag - 19.5&quot; x 37&quot; ($75)">Purchase</button></div></article>
+<div class="product-info"><div class="product-heading"><h3>American Flag Cross</h3><span class="price">$25</span></div><p>20&quot; x 12&quot;</p><button type="button" class="gold-button" data-product="American Flag Cross - 20&quot; x 12&quot; ($25)">Purchase</button></div></article>
 </div></div></section>
 <section class="work" id="work"><div class="inner"><p class="eyebrow">The workshop</p><h2 class="section-title">What I make</h2>
 <div class="cards">
@@ -114,7 +114,7 @@ dialog{color:var(--ink)}
 <label>Project type<select name="type"><option>Custom furniture</option><option>Handcrafted goods</option><option>Other</option><option>Product purchase</option></select></label>
 <label>Tell me about your project<textarea name="details" required placeholder="Include dimensions, style, budget or timing if known."></textarea></label>
 <p class="form-note">Continue to Gmail to send your request to artisancraftdesigns25@gmail.com.</p>
-<button class="gold-button" type="submit">Continue to Gmail</button>
+<button class="gold-button" type="submit" id="send-request">Continue to Gmail</button>
 </form>
 <div id="email-options" hidden>
 <p id="status" role="status"></p>
@@ -127,6 +127,11 @@ dialog{color:var(--ink)}
 const dialog=document.getElementById('request');
 const form=document.getElementById('inquiry');
 const options=document.getElementById('email-options');
+const mobileEmail=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) || window.matchMedia('(max-width: 767px) and (pointer: coarse)').matches;
+if(mobileEmail){
+  document.getElementById('send-request').textContent='Open email app';
+  document.querySelector('.form-note').textContent='Open your default email app to send your request to artisancraftdesigns25@gmail.com.';
+}
 function openRequest(product){
   form.reset();form.hidden=false;options.hidden=true;
   document.getElementById('request-title').textContent=product?'Purchase request':'Project inquiry';
@@ -146,9 +151,9 @@ form.addEventListener('submit',e=>{
   document.getElementById('gmail-link').href=gmail;
   document.getElementById('mail-link').href='mailto:'+address+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
   document.getElementById('request-text').value='To: '+address+'\nSubject: '+subject+'\n\n'+body;
-  document.getElementById('status').textContent='Gmail should open in a new tab. If it does not, use one of the options below. Send the email to finish.';
+  document.getElementById('status').textContent=mobileEmail?'Your email app should open. If it does not, use an option below. Send the email to finish.':'Gmail should open in a new tab. If it does not, use one of the options below. Send the email to finish.';
   form.hidden=true;options.hidden=false;
-  window.open(gmail,'_blank','noopener');
+  if(mobileEmail){window.location.href=document.getElementById('mail-link').href;}else{window.open(gmail,'_blank','noopener');}
 });
 document.getElementById('edit-request').addEventListener('click',()=>{options.hidden=true;form.hidden=false;});
 document.getElementById('copy-request').addEventListener('click',async()=>{
@@ -159,6 +164,7 @@ document.getElementById('copy-request').addEventListener('click',async()=>{
 </script>
 </body>
 </html>
+
 
 
 
